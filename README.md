@@ -11,8 +11,6 @@ These bugs don't throw. They don't crash. They just silently do the wrong thing.
 
 ## Why This Exists
 
-In an ideal world, you'd never need this package. Your codebase would have perfect async discipline from day one. But we don't live in that world — we live in the world of tight deadlines, legacy codebases, and that one PR where someone forgot an `await` and it somehow passed code review.
-
 MissingAwaitDetector is a Roslyn analyzer that catches async/await mistakes **at compile time** — the kind that are structurally valid C# but semantically dangerous. It's not about style preferences. It's about catching real bugs before they reach production.
 
 Whether you're:
